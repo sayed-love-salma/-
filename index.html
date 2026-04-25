@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إلى أغلى ما في حياتي 💖</title>
+    <style>
+        :root {
+            --pink-light: #ffe4e1;
+            --pink-main: #ffb6c1;
+            --pink-dark: #ff69b4;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--pink-light), var(--white));
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* تأثير القلوب المتحركة */
+        .heart {
+            position: fixed;
+            color: var(--pink-dark);
+            font-size: 20px;
+            user-select: none;
+            z-index: -1;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(105vh) rotate(360deg); }
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            max-width: 800px;
+            width: 90%;
+            margin: 50px auto;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(255, 182, 193, 0.5);
+            border: 2px solid var(--white);
+            text-align: center;
+        }
+
+        h1 { color: var(--pink-dark); font-size: 2.5rem; margin-bottom: 20px; }
+        
+        .audio-section {
+            margin: 30px 0;
+            padding: 20px;
+            background: var(--white);
+            border-radius: 50px;
+            display: inline-block;
+        }
+
+        .content-text {
+            line-height: 2;
+            color: #444;
+            font-size: 1.2rem;
+            text-align: justify;
+            white-space: pre-line; /* يحافظ على المسافات */
+        }
+
+        .highlight {
+            color: var(--pink-dark);
+            font-weight: bold;
+            font-size: 1.4rem;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 1.5rem;
+            color: var(--pink-dark);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>إلى ملكة قلبي 👸✨</h1>
+        
+        <div class="audio-section">
+            <p style="margin-bottom: 10px; color: #888;">شغلي الأغنية دي وانتي بتقرئي.. 🎧</p>
+            <audio controls>
+                <source src="https://www.image2url.com/r2/default/audio/1777156392613-50c97fab-e3cf-4188-86be-8ab4e212a905.mp3" type="audio/mpeg">
+                متصفحك لا يدعم مشغل الصوت.
+            </audio>
+        </div>
+
+        <div class="content-text">
+            اولاً كدا انا عرفتك ف حصه <span class="highlight">مستر محمد عبد القادر</span> واليوم دا فاكره كويس جدا جدا بصيتلك بالصدفه 👁 ومن يومها مقدرتش اشيل عيني من عليكي ابدا..
+            
+            عيشت معاكي❤️ سنتين هما احلى سنتين عشتهم ف حياتي وعشتهم وانا متطمن ومبسوط معاكي. انا عرفت بنات كتير بس مافيش واحده منهم تتقارن بيكي ابدا، انتي مختلفة تماماً..
+
+            حبيت فيكي كل حاجة، حبيت حبك ليا وحنيتك عليا 🥹 وتعبك معايا واستحملتي قسوتي وضغطي.. وعمرك ما طلبتي مني اغير اي حاجه فيا❤️‍🩹 برغم اني طول الوقت بعدل عليكي.
+
+            بحبك يا اغلى ما ليا واحسن حاجه شافتها عنيا، اقسم بالله بصلي وبدعي ربنا يكتبك ليا ويجعلك من نصيبي. فاكرة اول مرة كلمتك فون وقعدنا نص ساعة مش عارفين نقول اية؟ 🖤
+
+            انتي مختلفة ومش زي بنات اليومين دول ابدا، لا في اخلاقك ولا شكلك. وزي ما عودتك، اي حد يدايقك تعالي قوليلي علطول وانا هتصرف، لان الموضوع لما يخصك مبيهمنيش حد..
+
+            <div class="footer">بحبك اوووي يا أغلى حاجة ف حياتي 🌹💍</div>
+        </div>
+    </div>
+
+    <script>
+        // كود توليد القلوب العشوائية
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.opacity = Math.random();
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
